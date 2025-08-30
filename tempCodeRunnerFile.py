@@ -1,0 +1,1 @@
+# 1. Criar o eixo X com um número suficiente de pontos para
